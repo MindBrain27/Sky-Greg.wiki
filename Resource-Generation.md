@@ -1,16 +1,20 @@
 ## Basic Resource Generation
 
-You start with the following blocks on your platform however you must pick them up and place them back down again for them to function (just the Ore Generators). There are 2 main blocks. On the left is the Random Ore Generator (Placement) and on the right is the Raw Conversion Generator.
+You start with the following blocks on your platform however you might need pick them up and place them back down again for them to function (just the Ore Generators). There are 2 main blocks. On the left is the Random Ore Generator (Placement) and on the right is the Raw Conversion Generator.
 
 ### Random Ore Generator (Placement)
 
-Will generate 1 random ore above it for you to mine. Mine the ore away to generate another random ore. Use this mechanic to get at least 1 of a raw ore that you desire then use that raw ore in the Raw Conversion Generator. There is an upgraded version of this block that will produce an item in its inventory instead of placing a block in the world. This would be available once you obtain Steel Ingots.
+Will generate 1 random ore above it for you to mine. Mine the ore away to generate another random ore. Use this mechanic to get at least 1 of a raw ore that you desire then use that raw ore in the Raw Conversion Generator.
+
+There is an upgraded version of this block that will produce an item in its inventory instead of placing a block in the world. This would be available once you obtain Steel Ingots.
 
 ![2024-01-11_11 56 51](https://github.com/MindBrain27/Sky-Greg/assets/74363414/e5b6eef3-6244-4a77-a30e-c44eafe928bf)
 
 ### Raw Conversion Generator
 
-Insert a raw ore of any kind and it will generate a corresponding ore above it for you to mine. There is an upgraded version of this block that will produce an item in its inventory instead of placing a block in the world. This would be available once you obtain Steel Ingots.
+Insert a raw ore of any kind and it will generate a random variant of the corresponding ore above it for you to mine. There are a few valid setups for the very early game. Simple mining with a Crushing Hammer or Pickaxe, setting up a 3x3 and using a Mining Hammer, or even AE2 Annihilation Planes which can be incredibly fast and easily automated.
+
+There is an upgraded version of this block that will produce an item in its inventory instead of placing a block in the world, the Simple Ore Generator. This would be available quite early on once you obtain Steel Ingots.
 
 ![2024-01-11_11 58 27](https://github.com/MindBrain27/Sky-Greg/assets/74363414/9e653042-31e7-4104-b373-57f4fb9a705d)
 
